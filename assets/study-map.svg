@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 400" width="1080" height="400" font-family="Arial, sans-serif">
+<title>AIGP Coach community study library</title>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.6" fill="#45766b"/></pattern>
+</defs>
+<rect width="1080" height="400" rx="26" fill="#103932"/>
+<path fill="url(#dots)" d="M670 0h410v400H670z"/>
+<g fill="#fff">
+<g transform="translate(44 30)"><path fill-rule="evenodd" d="M31 8a23 23 0 1 0 15 40v6h10V31A23 23 0 0 0 31 8Zm0 11a12 12 0 1 1 0 24 12 12 0 0 1 0-24Z"/><rect x="46" y="8" width="10" height="10" rx="2" fill="#88efb7"/></g>
+<text x="119" y="73" font-size="34" font-weight="bold">AIGP Coach</text>
+<g font-size="62" font-weight="bold" letter-spacing="-2"><text x="52" y="183">One case.</text><text x="52" y="251" fill="#98f2bd">Three perspectives.</text></g>
+<text x="55" y="343" font-size="25">3 cheat sheets   ·   54 terms   ·   9 guides</text>
+</g>
+<path d="M736 84 C1030 112 590 273 907 317" fill="none" stroke="#9af5c3" stroke-width="4" stroke-dasharray="6 7"/>
+<g font-size="28" font-weight="bold" fill="#103932">
+<g transform="translate(685 42) rotate(-5 153 40)"><rect width="306" height="79" rx="14" fill="#f7faf6"/><circle cx="41" cy="40" r="22" fill="#aff2cb"/><text x="33" y="50">1</text><text x="83" y="50">AIGP</text><path d="m240 51 13-19 12 8 17-17" fill="none" stroke="#157555" stroke-width="5"/></g>
+<g transform="translate(734 156) rotate(4 153 40)"><rect width="306" height="79" rx="14" fill="#aff2cb"/><circle cx="41" cy="40" r="22" fill="#fff"/><text x="33" y="50">2</text><text x="83" y="50">CIPP/E</text><path d="M240 25h40m-40 14h40m-40 14h25" stroke="#157555" stroke-width="5"/></g>
+<g transform="translate(680 278) rotate(-4 153 40)"><rect width="306" height="79" rx="14" fill="#f7faf6"/><circle cx="41" cy="40" r="22" fill="#aff2cb"/><text x="33" y="50">3</text><text x="83" y="50">CIPM</text><path d="m241 39 13 13 25-27" fill="none" stroke="#157555" stroke-width="5"/></g>
+</g></svg>
