@@ -38,6 +38,10 @@ Run the same exercise with a different fact: the spreadsheet is not disclosed bu
 - Make and document notification decisions.
 - Recover, address causes and check the corrective actions.
 
+## What happens to the investigation copies?
+
+Fenwick closes the incident. Someone finds three copies of the customer spreadsheet in the investigation folder. Identify which evidence the team still needs, who can open it and when the team will review it again. Have the case owner document the reason for keeping each copy before removing duplicates. The [retention policy exercise](https://aigpcoach.com/guides/data-retention-policy-explained) helps turn that decision into a repeatable check.
+
 ## Sources
 
 Checked 2026-11-07. Selective revision notes, not legal advice or a complete official syllabus.

@@ -14,6 +14,10 @@ Fictional Larchstone Retail decides why it needs employee payroll processing and
 
 Those facts can support a controller–processor relationship. A processor does not need to be a passive machine with no technical discretion. The distinction includes the nature of the decisions: deciding practical implementation details is not automatically the same as determining the purpose or essential means. The arrangement still needs the applicable legal and contractual safeguards.
 
+## An employee writes directly to the payroll supplier
+
+The employee asks for a copy of their payroll records. The supplier also holds a separate job application from the same person. Who should handle each part? For payroll, follow the agreed process for helping Larchstone answer the request. For recruitment, check whether the supplier decided why and how to process the application itself. Use the [data subject request workflow](https://aigpcoach.com/guides/gdpr-data-subject-request-workflow) to trace the handovers.
+
 ## Independent reuse is a separate activity
 
 Now suppose the supplier decides to take payroll data and use it for its own unrelated market research. That is not simply another technical choice made to deliver payroll. The supplier has introduced a separate purpose.

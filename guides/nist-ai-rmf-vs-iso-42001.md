@@ -14,6 +14,10 @@ The AI RMF core uses Govern, Map, Measure and Manage. A team can use these funct
 
 Imagine fictional Bracken Health evaluating an assistant for staff scheduling. Mapping asks about context and affected people. Measurement needs suitable evidence, including how errors might appear under realistic use. Management concerns the response to risks, and governance establishes who makes and revisits the decisions. This example is a study illustration, not a claim that following four labels completes an assessment.
 
+## What if the rota looks accurate but one team gets every night shift?
+
+Ask Bracken Health to produce two pieces of evidence. A test against staff availability tells you whether the assistant can fill a shift. A breakdown of night shifts by team tells you who bears the cost. Decide who can change the rota before it goes out. Then try the [worked hiring example on model evaluation and impact assessment](https://aigpcoach.com/guides/ai-impact-assessment-vs-model-evaluation) and compare the two decisions.
+
 ## What the management-system idea adds
 
 ISO/IEC 42001 concerns an organisation’s AI management system. The public ISO overview describes requirements for establishing, implementing, maintaining and continually improving that system. A system here means organisational arrangements, not merely a software model.
